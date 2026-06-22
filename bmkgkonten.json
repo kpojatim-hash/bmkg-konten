@@ -1,0 +1,47 @@
+{
+  "prakiraan_kemarau": {
+    "title": "Prakiraan Musim Kemarau 2026",
+    "content": "<p>BMKG memprediksi musim kemarau tahun 2026 akan berlangsung dari bulan Juni hingga September dengan intensitas lebih kering dari tahun lalu.</p><ul><li><strong>Periode:</strong> Juni - September 2026</li><li><strong>Curah hujan:</strong> Rendah (0-50 mm/bulan)</li><li><strong>Suhu rata-rata:</strong> 27-32°C</li></ul><p>Masyarakat diimbau untuk menghemat air dan mewaspadai potensi kekeringan.</p>"
+  },
+  "prakiraan_hujan": {
+    "title": "Prakiraan Musim Hujan 2026/2027",
+    "content": "<p>Musim hujan diperkirakan akan mulai pada bulan November 2026 hingga Maret 2027.</p><ul><li><strong>Puncak hujan:</strong> Januari - Februari 2027</li><li><strong>Intensitas:</strong> Sedang hingga tinggi</li><li><strong>Wilayah rawan banjir:</strong> Bojonegoro, Lamongan, Gresik</li></ul><p>Waspada potensi banjir dan tanah longsor di daerah dataran tinggi.</p>"
+  },
+  "info_cuaca": {
+    "title": "Info Cuaca Terkini Jawa Timur",
+    "content": "<p>Prakiraan cuaca untuk wilayah Jawa Timur hari ini:</p><ul><li><strong>Pagi hari:</strong> Cerah berawan</li><li><strong>Siang hari:</strong> Berpotensi hujan ringan di daerah Malang dan Batu</li><li><strong>Suhu:</strong> 24-33°C</li><li><strong>Kelembaban:</strong> 65-85%</li></ul><p>Masyarakat diimbau tetap waspada terhadap perubahan cuaca.</p>"
+  },
+  "info_gempa": {
+    "title": "Informasi Gempa Bumi Terkini",
+    "content": "<p><strong>Gempa bumi terakhir terjadi pada tanggal 20 Juni 2026 pukul 14:30 WIB.</strong></p><ul><li><strong>Lokasi:</strong> 100 km Tenggara Pacitan, Jawa Timur</li><li><strong>Magnitudo:</strong> 4.2 SR</li><li><strong>Kedalaman:</strong> 10 km</li><li><strong>Dampak:</strong> Tidak berpotensi tsunami</li></ul><p>Update informasi gempa dapat diakses melalui aplikasi resmi BMKG.</p>"
+  },
+  "warning_cuaca": {
+    "title": "Warning Cuaca Ekstrim",
+    "content": "<p><strong>Peringatan dini cuaca ekstrim untuk tanggal 22-24 Juni 2026:</strong></p><ul><li><strong>Angin kencang:</strong> Kecepatan > 40 km/jam di perairan selatan</li><li><strong>Gelombang tinggi:</strong> 2.5 - 4 meter di Samudra Hindia</li><li><strong>Hujan deras:</strong> Potensi di daerah Malang Raya dan Lumajang</li></ul><p>Nelayan dan petani diimbau untuk meningkatkan kewaspadaan.</p>"
+  },
+  "warning_iklim": {
+    "title": "Warning Iklim Ekstrim",
+    "content": "<p><strong>Peringatan iklim ekstrim terkait fenomena El Niño:</strong></p><ul><li><strong>Dampak:</strong> Kekeringan lebih panjang di sebagian besar Jawa Timur</li><li><strong>Risiko gagal panen:</strong> di daerah pertanian tadah hujan</li><li><strong>Rekomendasi:</strong> Menggunakan varietas tahan kering dan irigasi efisien</li></ul><p>Petani disarankan untuk memantau informasi lebih lanjut dari dinas pertanian setempat.</p>"
+  },
+  "data_realtime": {
+    "title": "Data Realtime Stasiun Klimatologi",
+    "content": "<p><strong>Data cuaca realtime per 22 Juni 2026, pukul 07:00 WIB:</strong></p><ul><li><strong>Suhu:</strong> 26°C</li><li><strong>Kelembaban:</strong> 78%</li><li><strong>Kecepatan angin:</strong> 12 km/jam (Timur Laut)</li><li><strong>Curah hujan (24 jam):</strong> 0 mm</li><li><strong>Tekanan udara:</strong> 1010 hPa</li></ul><p>Data diperbarui setiap jam dari peralatan AWS di Stasiun Klimatologi Juanda.</p>"
+  },
+  "artikel_list": [
+    {
+      "title": "Prakiraan Musim Kemarau 2026",
+      "snippet": "BMKG memprediksi musim kemarau tahun 2026 akan berlangsung lebih panjang...",
+      "link": "https://terajana1078.blogspot.com/2026/06/prakiraan-kemarau-flutter.html"
+    },
+    {
+      "title": "Info Cuaca Terbaru",
+      "snippet": "Cuaca cerah berawan di sebagian besar wilayah Jawa Timur...",
+      "link": "https://terajana1078.blogspot.com/2026/06/info-cuaca-flutter.html"
+    },
+    {
+      "title": "Waspada Gelombang Tinggi",
+      "snippet": "BMKG mengeluarkan peringatan gelombang tinggi mencapai 4 meter...",
+      "link": "https://terajana1078.blogspot.com/2026/06/warning-cuaca-flutter.html"
+    }
+  ]
+}
